@@ -1,0 +1,13 @@
+event,outcome,pre,post,civ_pre,civ_post,civ_change,gha_pre,gha_post,gha_change,diff_in_diff,n_obs
+1994 CFA devaluation,gdp_per_capita_growth,1990-1993,1995-2000,-4.249,1.253,5.503,1.752,1.802,0.05,5.453,20
+2019-21 WAEMU reform,gdp_per_capita_growth,2015-2019,2021-2024,3.738,3.909,0.171,3.006,2.485,-0.521,0.692,18
+1994 CFA devaluation,exports_pct_gdp,1990-1993,1995-2000,30.763,30.281,-0.482,17.83,33.962,16.131,-16.614,20
+2019-21 WAEMU reform,exports_pct_gdp,2015-2019,2021-2024,24.63,23.757,-0.873,33.961,33.092,-0.869,-0.004,18
+1994 CFA devaluation,manufacturing_va_pct_gdp,1990-1993,1995-2000,16.511,11.419,-5.092,9.437,9.007,-0.43,-4.662,20
+2019-21 WAEMU reform,manufacturing_va_pct_gdp,2015-2019,2021-2024,11.774,13.097,1.323,10.47,11.021,0.55,0.773,18
+1994 CFA devaluation,inflation_pct,1990-1993,1995-2000,1.818,4.774,2.955,22.577,32.273,9.696,-6.741,20
+2019-21 WAEMU reform,inflation_pct,2015-2019,2021-2024,0.771,4.303,3.533,12.386,25.546,13.16,-9.627,18
+1994 CFA devaluation,fdi_inflows_pct_gdp,1990-1993,1995-2000,0.708,2.042,1.335,0.75,2.215,1.465,-0.13,20
+2019-21 WAEMU reform,fdi_inflows_pct_gdp,2015-2019,2021-2024,1.319,2.707,1.388,5.635,2.219,-3.416,4.804,18
+1994 CFA devaluation,oda_received_pct_gni,1990-1993,1995-2000,7.489,6.705,-0.783,10.923,9.545,-1.378,0.594,20
+2019-21 WAEMU reform,oda_received_pct_gni,2015-2019,2021-2024,1.614,2.72,1.106,2.278,1.744,-0.534,1.64,16

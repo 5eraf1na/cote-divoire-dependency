@@ -1,0 +1,6 @@
+,fdi_inflows_pct_gdp,oda_received_pct_gni,manufacturing_va_pct_gdp,gdp_per_capita_growth,net_primary_income_payments_pct_gdp
+fdi_inflows_pct_gdp,1.0,-0.013,-0.065,0.315,0.902
+oda_received_pct_gni,-0.013,1.0,0.349,-0.212,-0.02
+manufacturing_va_pct_gdp,-0.065,0.349,1.0,-0.102,0.338
+gdp_per_capita_growth,0.315,-0.212,-0.102,1.0,-0.165
+net_primary_income_payments_pct_gdp,0.902,-0.02,0.338,-0.165,1.0
